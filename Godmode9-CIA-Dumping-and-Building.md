@@ -1,5 +1,3 @@
-# Godmode9 CIA Dumping and Building
-
 ## Terms used in this Guide
 - TitleID
     - TitleID consists of 32 numeric character. Like 0004000000030000. You can find them in [3dsdb](http://www.3dsdb.com/)

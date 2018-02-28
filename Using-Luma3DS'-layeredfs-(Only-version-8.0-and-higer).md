@@ -1,5 +1,4 @@
-
-**Note: THIS IS NOT A SUBSTITUTION FOR SALTYSD FOR SSB4*
+*Note: THIS IS NOT A SUBSTITUTION FOR SALTYSD FOR SSB4*
 
 1. Dump files that you wish to modify using [this](https://github.com/knight-ryu12/godmode9-layeredfs-usage/blob/master/godmode9_cia_dumping_and_building.md) *(if you are provided files from say a rom hack, you can skip this and go to step 3)*
 2. Make changes as you see. I suggest that you make copies of files before modifying them, and backup to your PC or Cloud.

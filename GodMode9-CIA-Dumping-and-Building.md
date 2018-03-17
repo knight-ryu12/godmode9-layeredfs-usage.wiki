@@ -29,7 +29,7 @@
     - note: there may be something before .cia, it is perfectly fine.
 
 ### Dumping other files from CIAs (for ROM Hacking purposes)
-1. Navigate to the .cia you wish to extract files from.
+1. Navigate to the .CIA you wish to extract files from.
 2. Select it and select CIA image options... > Mount image to drive.
 3. Select the first folder, it should be called something like 0000.00000002 (names vary depending on the title).
     1. Make sure that the ROMFS is about the size of the installed title. If it is not, then the actual game content may be in another folder.

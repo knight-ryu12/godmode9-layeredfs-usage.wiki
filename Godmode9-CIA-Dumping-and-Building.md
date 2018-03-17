@@ -3,7 +3,6 @@
     - TitleID consists of 32 numeric character. Like 0004000000030000. You can find them in [3dsdb](http://www.3dsdb.com/)
 - CIA
     - **C**TR **I**mportable **A**rchive. Technical details [here](https://www.3dbrew.org/wiki/CIA)
--
 
 ### Dumping and Converting A Cartridge Game To CIA
 1. Select \[C:\]GAMECART.

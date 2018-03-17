@@ -1,13 +1,16 @@
 ## Terms used in this Guide
 - TitleID
     - TitleID consists of 32 numeric character. Like 0004000000030000. You can find them in [3dsdb](http://www.3dsdb.com/)
+- CIA
+    - **C**TR **I**mportable **A**rchive. Technical details [here](https://www.3dbrew.org/wiki/CIA)
+-
 
 ### Dumping and Converting A Cartridge Game To CIA
 1. Select \[C:\]GAMECART.
 2. Select The \[TitleID\]\_v00.trim.3ds file.
 3. Select NCSD image options... > Build CIA from file.
 4. Wait until operation finishes.
-5. The CIA will be in /gm9/out/[TitleID].cia (there may be more information than this in the name, that is perfectly fine and does not mean anything bad).
+5. The CIA will be in /gm9/out/\[TitleID\].cia (there may be more information than this in the name, that is perfectly fine and does not mean anything bad).
 
 ### Dumping An Installed SD Title As A CIA
 1. Select [A:] SYSNAND SD.
@@ -49,7 +52,7 @@
 7. Navigate to a folder in which you wish to extract files to, and press Y to paste the files.
 
 ### Dumping other files from system titles
-1. Select [1:] SYSNAND CTRNAND.
+1. Select \[1:\] SYSNAND CTRNAND.
 2. Highlight the "titles" folder, press R+A and select "Search for titles"
 3. Select the .tmd, and then "Open containing folder"
 4. Select the largest .app > NCCH Options... > mount image to drive.
@@ -74,7 +77,7 @@
     2. If it does fail, then the title is already decrypted and you can move on.
 2. Open it again > CIA image options... > Mount image to drive.
 3. You should see a folder (or two if the title has a manual) and .apps with the same names. Select the .app > NCCH image options... > decrypt file (0:/gm9/out).
-    1. If you have multiple, go through each .app and make sure there is not a Manual.bcma inside of the romfs (the manual ncch image is typically around 3mb, so if you have another .app which is obviously larger, go with that one).
+    1. If you have multiple, go through each .app and make sure there is not a Manual.bcma inside of the romfs (the manual NCCH image is typically around 3mb, so if you have another .app which is obviously larger, go with that one).
     2. If it does fail, then the title is already decrypted and you can move on. If it didn't fail, then you are done.
 4. Select the same .app again and select Copy to 0:/gm9/out.
 5. Rename the .app to have the file extension of .cxi.

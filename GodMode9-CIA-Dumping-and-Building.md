@@ -12,11 +12,11 @@
 5. The CIA will be in /gm9/out/\[TitleID\].cia (there may be more information than this in the name, that is perfectly fine and does not mean anything bad).
 
 ### Dumping A Nintendo DS Cartridge As A NDS
-1. Select \[C:\]GAMECART.
-2. Select The `\[GAMENAME\]_\[4 Character\]01_00.trim.nds` file. (File name numeric character may vary.)
+1. Select `[C:]GAMECART`.
+2. Select The `.trim.nds` file. (* means there is any name on there. like `POKEDUN SORA_C2SJ01_00`)
 3. Select Copy to /gm9/out.
 4. Wait until operation finishes.
-5. The NDS will be on /gm9/out/\[GAMENAME\]_\[4 Character\]01_00.trim.nds.
+5. The NDS will be on `/gm9/out/`.
 
 ### Dumping An Installed SD Title As A CIA
 1. Select [A:] SYSNAND SD.

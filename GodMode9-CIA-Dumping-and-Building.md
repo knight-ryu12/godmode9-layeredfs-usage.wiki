@@ -13,7 +13,7 @@
 
 ### Dumping A Nintendo DS Cartridge As A NDS
 1. Select \[C:\]GAMECART.
-2. Select The \[GAMENAME\]_\[4 Character\]01_00.trim.nds file. (File name numeric character may vary.)
+2. Select The `\[GAMENAME\]_\[4 Character\]01_00.trim.nds` file. (File name numeric character may vary.)
 3. Select Copy to /gm9/out.
 4. Wait until operation finishes.
 5. The NDS will be on /gm9/out/\[GAMENAME\]_\[4 Character\]01_00.trim.nds.

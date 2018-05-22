@@ -1,3 +1,9 @@
+# ABOUT PIRACY
+It is **ILLEGAL** to share/link any files produced in following steps.
+
+if you intended to use this guide to share/link, Stop.
+
+
 ## Terms used in this Guide
 - TitleID
     - TitleID consists of 16 numeric character. Like 0004000000030000. You can find them in [3dsdb](http://www.3dsdb.com/)

@@ -28,8 +28,9 @@ if you intended to use this guide to share/link, Stop.
 1. Select `[A:] SYSNAND SD`.
 2. Select title, **highlight** `00040000` if you are dumping a full title or `0004000e` for an update, press R+A and select "Search for titles".
 3. Find the title which you want to dump with A button. The names are usually accurate enough.
-4. Select `TMD file options...` > `Build CIA (standard)`.
-5. The CIA will be in `/gm9/out/[titleID].cia`.
+4. Select `TMD file options...`.
+5. Select `Build CIA (legit)` if you intend to install into same console, otherwise select `Build CIA (standard)`.
+6. The CIA will be in `/gm9/out/[titleID].cia`.
 
 ### Dumping A System Title As A CIA
 *(Note: You may need the TitleID of the System App, a list of these can be found [here](https://www.3dbrew.org/wiki/Title_list "System Title List"))*

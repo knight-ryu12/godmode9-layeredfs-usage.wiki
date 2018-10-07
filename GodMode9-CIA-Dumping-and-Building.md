@@ -6,7 +6,7 @@ if you intended to use this guide to share/link, Stop.
 
 ## Terms used in this Guide
 - TitleID
-    - TitleID consists of 16 numeric character. Like 0004000000030000. You can find them in [3dsdb](http://www.3dsdb.com/)
+    - TitleID consists of 16 numeric character. Like 0004000000030000. You can find them in [hax0kartik 3dsdb](https://hax0kartik.github.io/3dsdb/)
 - CIA
     - **C**TR **I**mportable **A**rchive. Technical details [here](https://www.3dbrew.org/wiki/CIA)
 

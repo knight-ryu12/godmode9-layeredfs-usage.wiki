@@ -1,4 +1,5 @@
 *Note: THIS IS NOT A SUBSTITUTION FOR SALTYSD FOR SSB4*
+
 *Follow [Zeta's guide](https://zetadesigns.github.io/randomizing-layeredfs.html) for Pokemon Randomization.*
 
 

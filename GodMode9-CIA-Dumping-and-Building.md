@@ -11,6 +11,7 @@ if you intended to use this guide to share/link, Stop.
     - **C**TR **I**mportable **A**rchive. Technical details [here](https://www.3dbrew.org/wiki/CIA)
 
 ### Dumping and Converting A Cartridge Game To CIA
+**Warning: This'll take 2x SD size of actual cart size**
 1. Select `[C:]GAMECART`.
 2. Select The `[TitleID]_v00.trim.3ds` file.
 3. Select NCSD image options... > Build CIA from file.

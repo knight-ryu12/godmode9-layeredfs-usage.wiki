@@ -191,9 +191,9 @@ SNES VC are strangely made so the ROM is altered and cannot be extracted without
 ***
 
 ### Acknowledgements
-I'd like to thank Chromaryu#6870, Spunky#0030, radostin04#1337, Hikaru#1042 and eip∞#3283.
+I'd like to thank Chromaryu#6870, Spunky#0030, radostin04#1337, Hikaru#1042, eip∞#3283 and validusername16#9643.
 
-Thanks to arm9#6666 for the wiki.
+Thanks to arm9#6666 for the markdown conversion.
 
  This tutorial wouldn't be the same without your help. 
 

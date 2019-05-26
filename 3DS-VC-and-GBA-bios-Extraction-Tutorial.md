@@ -1,4 +1,3 @@
-# 3DS-VC-and-GBA-bios-Extraction-Tutorial
 
 # How to extract a ROM file out of a 3DS Virtual Console
 

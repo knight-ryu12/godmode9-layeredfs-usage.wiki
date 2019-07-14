@@ -39,3 +39,9 @@ This method doesn't require you to have twice the size to install the .cia and i
 7. Say Yes or No if you want to install another cartridge, saying No will make you reboot
 
 8. Your game is now installed.
+
+# Acknowledgements
+
+I'd like to thank [Aspargas2](https://github.com/aspargas2) for his hard work at making this tool possible, I am not the creator of CartInstall, I'm just one of the testers
+
+And obviously, all the testers

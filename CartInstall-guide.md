@@ -28,15 +28,15 @@ This method doesn't require you to have twice the size to install the .cia and i
 
 2. Power on your console while holding the Start button.
 
-3. Select ``CartInstall`` and press A
+3. Select ``CartInstall`` and press A.
 
-4. Decide if you want to read the readme
+4. Decide if you want to read the readme.
 
-5. Unlock the SysNAND write permissions
+5. Unlock the SysNAND write permissions.
 
-6. Wait until the process finishes
+6. Wait until the process finishes.
 
-7. Say Yes or No if you want to install another cartridge, saying No will make you reboot
+7. Say Yes or No if you want to install another cartridge, saying No will make you reboot.
 
 8. Your game is now installed.
 

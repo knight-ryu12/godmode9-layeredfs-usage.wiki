@@ -42,8 +42,8 @@ This method doesn't require you to have twice the size to install the .cia and i
 
 # Acknowledgements
 
-I'd like to thank [Aspargas2](https://github.com/aspargas2) for his hard work at making this tool possible, I am not the creator of CartInstall, I'm just one of the testers
+I'd like to thank [Aspargas2](https://github.com/aspargas2) for his hard work at making this tool possible, I am not the creator of CartInstall, I'm just one of the testers.
 
-[d0k3](https://github.com/d0k3) for making GodMode9
+Everyone who contributed in any way to [GodMode9](https://github.com/d0k3/GodMode9), as this is just a fork of it
 
 And obviously, all the testers

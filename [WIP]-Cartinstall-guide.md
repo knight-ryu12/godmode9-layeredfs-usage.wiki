@@ -9,11 +9,11 @@ Brief informative moment
   
 __What is Cartinstall?__
 
-Cartinstall is, like the name implies, a method to install a 3DS cartridge directly to your SD card.
+Cartinstall is a gm9 fork and, as the name implies, a method to install a 3DS cartridge directly to your SD card.
 
 __Why should I use this instead of the regular method?__
 
-This method doesn't require you to have twice the size to install the .cia and is considerably faster (insert percentage here)
+This method doesn't require you to have twice the size to install the .cia and is 50% faster than the manual method.
 
 ## What you will need
 * A modded 3DS running LumaCFW with GodMode9 (insert link to latest GodMode9)

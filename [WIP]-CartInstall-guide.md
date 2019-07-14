@@ -21,7 +21,7 @@ This method doesn't require you to have twice the size to install the .cia and i
 * [CartOnstall](https://github.com/aspargas2/CartInstall/releases/latest/)
 * A 3DS game cartridge 
 
-![](https://i.imgur.com/LafmTCt.jpg)
+***
 
 # Section I: Installing
 1. Place ``CartInstall.firm`` in ``luma/payloads``

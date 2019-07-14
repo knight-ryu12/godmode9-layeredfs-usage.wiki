@@ -44,6 +44,12 @@ This method doesn't require you to have twice the size to install the .cia and i
 
 I'd like to thank [Aspargas2](https://github.com/aspargas2) for his hard work at making this tool possible, I am not the creator of CartInstall, I'm just one of the testers.
 
-Everyone who contributed in any way to [GodMode9](https://github.com/d0k3/GodMode9), as this is just a fork of it
+Everyone who contributed in any way to d0k3's GodMode9, as this is just a fork of it
 
-And obviously, all the testers
+3DBrew and all its editors, for being an essential resource in making this tool
+
+@BpyH64 for figuring out the CMACs on the .cmd files, without which this tool would not be possible
+
+@wwylele for reverse engineering and documenting the internal format of the 3DS's .db files, and for creating a tool that is able to modify those files, which was the inspiration for this tool's ability to modify those files from the arm9
+
+Everyone in crc on the Nintendo Homebrew Discord server who helped test this

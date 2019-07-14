@@ -18,7 +18,7 @@ This method doesn't require you to have twice the size to install the .cia and i
 
 ## What you will need
 * A modded 3DS running LumaCFW
-* [CartOnstall](https://github.com/aspargas2/CartInstall/releases/latest/)
+* [CartInstall](https://github.com/aspargas2/CartInstall/releases/latest/)
 * A 3DS game cartridge 
 
 ***

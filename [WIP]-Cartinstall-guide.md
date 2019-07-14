@@ -18,7 +18,9 @@ This method doesn't require you to have twice the size to install the .cia and i
 ## What you will need
 * A modded 3DS running LumaCFW with [GodMode9](https://github.com/d0k3/GodMode9/releases/tag/v1.8.0)
 * [Cartinstall](https://github.com/aspargas2/CartInstall/releases/latest/)
-* A 3DS game cartridge (probably a imgur thumbnail)
+* A 3DS game cartridge 
+
+![](https://i.imgur.com/LafmTCt.jpg)
 
 # Section I: Installing
 1. Place ``Cartinstall.firm`` in ``luma/payloads``

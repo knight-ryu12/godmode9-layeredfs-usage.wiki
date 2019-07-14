@@ -9,7 +9,8 @@ Brief informative moment
   
 __What is Cartinstall?__
 
-Cartinstall is a gm9 fork and, as the name implies, a method to install a 3DS cartridge directly to your SD card.
+Cartinstall is a gm9 fork and, as the name implies, 
+is a method to install a 3DS cartridge directly to your SD card.
 
 __Why should I use this instead of the regular method?__
 

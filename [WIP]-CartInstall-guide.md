@@ -1,4 +1,4 @@
-# How to install a 3DS cartridge directly with Cartinstall
+# How to install a 3DS cartridge directly with CartInstall
 > by Glazed_Belmont 
 
 **In this guide, you will be shown how to install your 3DS cartridge directly to your SD card without having to dump it and install it with FBI**
@@ -7,9 +7,9 @@
 ***
 Brief informative moment
   
-__What is Cartinstall?__
+__What is CartInstall?__
 
-Cartinstall is a gm9 fork and, as the name implies, 
+CartInstall is a gm9 fork and, as the name implies, 
 is a method to install a 3DS cartridge directly to your SD card.
 
 __Why should I use this instead of the regular method?__
@@ -17,18 +17,18 @@ __Why should I use this instead of the regular method?__
 This method doesn't require you to have twice the size to install the .cia and is 50% faster than the manual method.
 
 ## What you will need
-* A modded 3DS running LumaCFW with [GodMode9](https://github.com/d0k3/GodMode9/releases/tag/v1.8.0)
-* [Cartinstall](https://github.com/aspargas2/CartInstall/releases/latest/)
+* A modded 3DS running LumaCFW
+* [CartOnstall](https://github.com/aspargas2/CartInstall/releases/latest/)
 * A 3DS game cartridge 
 
 ![](https://i.imgur.com/LafmTCt.jpg)
 
 # Section I: Installing
-1. Place ``Cartinstall.firm`` in ``luma/payloads``
+1. Place ``CartInstall.firm`` in ``luma/payloads``
 
 2. Power on your console while holding the Start button.
 
-3. Select ``Cartinstall`` and press A
+3. Select ``CartInstall`` and press A
 
 4. Decide if you want to read the readme
 

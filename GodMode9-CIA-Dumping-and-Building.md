@@ -25,9 +25,9 @@ if you intended to use this guide to share/link, Stop.
 4. Wait until the operation finishes.
 5. The `*.trim.nds` file will be in `/gm9/out/`.
 
-### Dumping An Installed SD Title As A CIA
+### Dumping An Installed SD Title Or Update/DLC As A CIA
 1. Select `[A:] SYSNAND SD`.
-2. Select title, **highlight** `00040000` if you are dumping a full title or `0004000e` for an update, press R+A and select "Search for titles".
+2. Select title, **highlight** `00040000` if you are dumping a full title or `0004000e` for an update, `0004008c` for DLC, press R+A and select "Search for titles".
 3. Find the title which you want to dump with A button. The names are usually accurate enough.
 4. Select `TMD file options...`.
 5. Select `Build CIA (legit)` if you intend to install into same console, otherwise select `Build CIA (standard)`.
